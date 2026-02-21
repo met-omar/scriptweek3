@@ -1,0 +1,16 @@
+from scp3 import *
+counter=0
+for i in omar:
+    try:
+        x=i['status']
+        print(type(i))
+        lasti=str(i)
+        if x.starswith('big'):
+            counter+=1
+            with open("fistik.txt", "a", encoding='utf-8') as f:
+                f.write("ırmak" + '\n')
+        else:
+            pass
+    except:
+        pass
+    print(counter)
